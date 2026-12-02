@@ -20,7 +20,7 @@ for script in "$ROOT"/scripts/*.zsh "$ROOT"/scripts/lib/*.zsh \
   "$ROOT"/scripts/build-rawinput-artifact.zsh "$ROOT"/scripts/configure-keyboard.zsh \
   "$ROOT"/scripts/verify-live-runtime.zsh "$ROOT"/scripts/diagnose.zsh \
   "$ROOT"/scripts/deploy-app.zsh "$ROOT"/scripts/launch-patcher.zsh \
-  "$ROOT"/scripts/verify-registration.zsh; do
+  "$ROOT"/scripts/verify-registration.zsh "$ROOT"/scripts/run-phase.zsh; do
   zsh -n "$script"
 done
 
